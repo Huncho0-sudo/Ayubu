@@ -1,0 +1,7 @@
+{
+  "name": "EVA: AI Wellness Companion",
+  "description": "A futuristic period tracking and wellness app that combines advanced AI voice interaction, mood-adaptive support, and nutrition advice. EVA is your personal wellness companion who listens, speaks, and supports you throughout your entire cycle with empathy and intelligence.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
